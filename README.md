@@ -1,13 +1,14 @@
 <h1 align="center">Hi, I'm yongcrane 👋</h1>
 
 <p align="center">
-  <b>Backend Developer</b> · 꾸준히 만들고, 꾸준히 배우는 개발자
+  <b>Full-Stack Developer</b> · 꾸준히 만들고, 꾸준히 배우는 개발자
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Samsung_Brity_RPA-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="Samsung Brity RPA"/>
 </p>
 
 ---
@@ -21,6 +22,7 @@
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger"/>
+  <img src="https://img.shields.io/badge/Samsung_Brity_RPA-1428A0?style=flat-square&logo=samsung&logoColor=white" alt="Samsung Brity RPA"/>
 </p>
 
 ### 📘 Familiar
@@ -46,8 +48,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yongcrane96&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yongcrane96&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://img.shields.io/github/followers/yongcrane96?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/yongcrane96&query=$.public_repos&label=Public%20Repos&style=for-the-badge&logo=github" alt="Public Repos"/>
 </p>
 
 <p align="center">
