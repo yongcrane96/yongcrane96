@@ -1,58 +1,67 @@
-## yongcrane 😄
-<!-- Header -->
+<h1 align="center">Hi, I'm yongcrane 👋</h1>
 
-   <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Techs &amp; Tools</h2><a id="user-content-techs--tools" class="anchor" aria-label="Permalink: Techs &amp; Tools" href="#techs--tools"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-    <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Proficient</h3>
-        <a id="user-content-proficient" class="anchor" aria-label="Permalink: Proficient" href="#proficient"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
-            <path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/c80111f3edef958ed0985c7420ff952641f58b16e7f4e76dc8ff41bbfd37006d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537072696e67426f6f742d3644423333463f7374796c653d666c61742d737175617265266c6f676f3d537072696e67626f6f74266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/c80111f3edef958ed0985c7420ff952641f58b16e7f4e76dc8ff41bbfd37006d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537072696e67426f6f742d3644423333463f7374796c653d666c61742d737175617265266c6f676f3d537072696e67626f6f74266c6f676f436f6c6f723d7768697465" alt="SPRINGBOOT" data-canonical-src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat-square&amp;logo=Springboot&amp;logoColor=white" style="max-width: 100%;"></a>
-<a target="_blank" href="#"><img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white" alt="Java"></a>
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/53f2f82ece640392a87ea69ee42fba2c221e51626b29b28c026e009fb35ecf05/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537072696e672d3644423333463f7374796c653d666c61742d737175617265266c6f676f3d737072696e67266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/53f2f82ece640392a87ea69ee42fba2c221e51626b29b28c026e009fb35ecf05/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537072696e672d3644423333463f7374796c653d666c61742d737175617265266c6f676f3d737072696e67266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&amp;logo=spring&amp;logoColor=white" style="max-width: 100%;"></a>
-        <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/3f7fcc813b8c50ad6d9974504977466eef947f12b3bad1a67a858305c42a0134/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d7953514c2d3434373941313f7374796c653d666c61742d737175617265266c6f676f3d4d7953716c266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/3f7fcc813b8c50ad6d9974504977466eef947f12b3bad1a67a858305c42a0134/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d7953514c2d3434373941313f7374796c653d666c61742d737175617265266c6f676f3d4d7953716c266c6f676f436f6c6f723d7768697465" alt="MySQL" data-canonical-src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=MySql&amp;logoColor=white" style="max-width: 100%;"></a>
-        <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/f15a34d13ddcee3b0f25a3d98386be9d29e3e99aca0180f4ed043b2bbe881957/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537761676765722d3835454132443f7374796c653d666c61742d737175617265266c6f676f3d73776167676572266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/f15a34d13ddcee3b0f25a3d98386be9d29e3e99aca0180f4ed043b2bbe881957/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537761676765722d3835454132443f7374796c653d666c61742d737175617265266c6f676f3d73776167676572266c6f676f436f6c6f723d7768697465" alt="swagger" data-canonical-src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&amp;logo=swagger&amp;logoColor=white" style="max-width: 100%;"></a></p>
-    <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Familiar</h3><a id="user-content-familiar" class="anchor" aria-label="Permalink: Familiar" href="#familiar"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/1637190e5945dde753c7be81fea52560f7cad35a627083a46b95d13c9ea37e1c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d6f6e676f44422d3437413234383f7374796c653d666c61742d737175617265266c6f676f3d4d7953716c266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/1637190e5945dde753c7be81fea52560f7cad35a627083a46b95d13c9ea37e1c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d6f6e676f44422d3437413234383f7374796c653d666c61742d737175617265266c6f676f3d4d7953716c266c6f676f436f6c6f723d7768697465" alt="MongoDB" data-canonical-src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=MySql&amp;logoColor=white" style="max-width: 100%;"></a>
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/82400dabc6604499f2e55a8a57d6624b19a1ade9332e6f7a8c631727e084fbfe/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f416d617a6f6e204157532d3233324633453f7374796c653d666c61742d737175617265266c6f676f3d616d617a6f6e617773266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/82400dabc6604499f2e55a8a57d6624b19a1ade9332e6f7a8c631727e084fbfe/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f416d617a6f6e204157532d3233324633453f7374796c653d666c61742d737175617265266c6f676f3d616d617a6f6e617773266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Amazon AWS-232F3E?style=flat-square&amp;logo=amazonaws&amp;logoColor=white" style="max-width: 100%;"></a>
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/60eb2b57aa706fb9f82149695e18d28a1a47450cc80e3a74b15060f4d47c18d0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446f636b65722d3234393645443f7374796c653d666c61742d737175617265266c6f676f3d646f636b6572266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/60eb2b57aa706fb9f82149695e18d28a1a47450cc80e3a74b15060f4d47c18d0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446f636b65722d3234393645443f7374796c653d666c61742d737175617265266c6f676f3d646f636b6572266c6f676f436f6c6f723d7768697465" alt="docker" data-canonical-src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" style="max-width: 100%;"></a>
-<a target="_blank" href="#"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"></a>
-<a target="_blank" href="#"><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"></a>        
-<a target="_blank" href="#"><img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"></a>
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/941df097fb00d4e2cd7a4f14e0cdc8e1ab5e8f43b3979c4b177ea68faac819e7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537072696e675f53656375726974792d3644423333463f7374796c653d666c61742d737175617265266c6f676f3d737072696e677365637572697479266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/941df097fb00d4e2cd7a4f14e0cdc8e1ab5e8f43b3979c4b177ea68faac819e7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537072696e675f53656375726974792d3644423333463f7374796c653d666c61742d737175617265266c6f676f3d737072696e677365637572697479266c6f676f436f6c6f723d7768697465" alt="springsecurity" data-canonical-src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&amp;logo=springsecurity&amp;logoColor=white" style="max-width: 100%;"></a></p>
-    <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Tried</h3><a id="user-content-tried" class="anchor" aria-label="Permalink: Tried" href="#tried"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-    <p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/4250d823fca3c28aab73bf5ef435af41ad5c83fc65b92a19305cdb9fa59c2857/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4170616368655f4b61666b612d3233314632303f7374796c653d666c61742d737175617265266c6f676f3d6170616368656b61666b61266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/4250d823fca3c28aab73bf5ef435af41ad5c83fc65b92a19305cdb9fa59c2857/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4170616368655f4b61666b612d3233314632303f7374796c653d666c61742d737175617265266c6f676f3d6170616368656b61666b61266c6f676f436f6c6f723d7768697465" alt="kafka" data-canonical-src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&amp;logo=apachekafka&amp;logoColor=white" style="max-width: 100%;"></a>
-<a target="_blank" href="#"><img src="https://img.shields.io/badge/MSA-5D5D5D?style=flat-square&logo=microservices&logoColor=white" alt="MSA"></a>
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/77ee742641b07fe8805c00ca44e58718400e69e0c7e40e81d5de2a4dd498f1a4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3631444146423f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/77ee742641b07fe8805c00ca44e58718400e69e0c7e40e81d5de2a4dd498f1a4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3631444146423f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d7768697465" alt="react" data-canonical-src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=white" style="max-width: 100%;"></a></p>
+<p align="center">
+  <b>Backend Developer</b> · 꾸준히 만들고, 꾸준히 배우는 개발자
+</p>
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yongcrane96&layout=donut&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width="38%">
-</a>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=yongcrane96&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width="56%">
-</a>
+---
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=yongcrane96&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF" width="94%">
-</a>
+## 🛠 Tech Stack
 
-<p dir="auto">
-    <a target="_blank" href="https://capsule-render.vercel.app/api?type=rect&color=0:2F2F2F,10:3C3C3C,30:4A4A4A,75:6E6E6E,100:8C8C8C&height=40&section=footer&text=&fontSize=0">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F2F2F,10:3C3C3C,30:4A4A4A,75:6E6E6E,100:8C8C8C&height=40&section=footer&text=&fontSize=0" width="100%">
-    </a>
-</p></article>
+### ✅ Proficient
+<p>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger"/>
+</p>
 
+### 📘 Familiar
+<p>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+  <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
+</p>
 
-<!--
-**yongcrane96/yongcrane96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌱 Tried
+<p>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/MSA-5D5D5D?style=flat-square&logo=hexo&logoColor=white" alt="MSA"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yongcrane96&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yongcrane96&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yongcrane96&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/58A6FF/yongcrane96" alt="Contribution Graph" width="90%"/>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://github.com/yongcrane96">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
